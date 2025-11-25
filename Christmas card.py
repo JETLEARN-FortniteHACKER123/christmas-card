@@ -1,0 +1,36 @@
+import pygame
+import time
+pygame.init()
+WIDTH = 600
+HEIGHT = 600
+display_surface=pygame.display.set_mode((WIDTH, HEIGHT))
+pygame.display.set_caption('Merry Christmas Card')
+img = pygame.image.load("xmasdinner.jpg" )
+image = pygame.transform.scale(img, (WIDTH, HEIGHT))
+while (True):
+    font=pygame.font.SysFont("impact", 32)
+    text = font.render("Merry Christmas and Happy New Year!", True, (0, 0, 0))
+    display_surface.fill((255, 255, 255))
+    display_surface.blit(image, (0, 0))
+    display_surface.blit(text, (50, 550))
+    pygame.display.update()
+    time.sleep(5)
+    img2 = pygame.image.load("cool-santa-claus.jpg" )
+    image2 = pygame.transform.scale(img2, (WIDTH, HEIGHT))
+    font2=pygame.font.SysFont("comicsansms", 32)
+    text2 = font2.render("Santa claus is coming to town!", True, (0, 0, 0))
+    display_surface.fill((255, 255, 255))
+    display_surface.blit(image2, (0, 0))
+    display_surface.blit(text2, (50, 550))
+    pygame.display.update()
+    time.sleep(5)
+    img3 = pygame.image.load("christmas images.jpg" )
+    image3 = pygame.transform.scale(img3, (WIDTH, HEIGHT))
+    font3=pygame.font.SysFont("impact", 32)
+    text3 = font3.render("  Enjoy the holiday season with your family!", True, (0, 0, 0))
+    display_surface.fill((255, 255, 255))
+    display_surface.blit(image3, (0, 0))
+    display_surface.blit(text3, (50, 550))
+    pygame.display.update()
+    time.sleep(5)
+    
